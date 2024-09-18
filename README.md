@@ -1,1 +1,1 @@
-# Java-Indiv-1
+# Compatibility Of Zodiac Signs
